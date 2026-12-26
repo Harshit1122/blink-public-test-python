@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  py-test:
+    build:
+      context: .
+    ports:
+      - "5006:5006"
+    environment:
+      ENVIRONMENT: "${ENVIRONMENT:-production}"
+      PORT: "${PORT:-5006}"
+      WEB_CONCURRENCY: "${WEB_CONCURRENCY:-2}"
+    restart: unless-stopped
