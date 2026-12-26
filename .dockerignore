@@ -1,0 +1,113 @@
+# Version control
+.git
+.gitignore
+.gitattributes
+.gitmodules
+.svn
+.hg
+.bzr
+
+# IDE and editor files
+.vscode
+.idea
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings
+*.sublime-project
+*.sublime-workspace
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Testing and coverage
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.cover
+.hypothesis/
+nosetests.xml
+
+# Linters and type checkers
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+.flake8
+.pylint.d/
+
+# Django specific
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+*.pot
+*.mo
+
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Build artifacts and distributions
+build/
+dist/
+*.tar.gz
+*.whl
+*.zip
+
+# Docker files
+Dockerfile*
+docker-compose*
+.dockerignore
+
+# Documentation and misc
+README*
+CHANGELOG*
+LICENSE*
+docs/
+*.md
+*.rst
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+.travis.yml
+.circleci/
+
+# Keep files required for build
+!requirements.txt
+!manage.py
+!gunicorn.conf.py
+!gettingstarted/
+!hello/
+!fixtures/
